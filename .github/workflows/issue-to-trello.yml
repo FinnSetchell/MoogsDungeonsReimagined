@@ -33,7 +33,7 @@ jobs:
         env:
           TRELLO_API_KEY: ${{ secrets.TRELLO_API_KEY }}
           TRELLO_API_TOKEN: ${{ secrets.TRELLO_API_TOKEN }}
-          TRELLO_LIST_ID: "6a7d62926da97fd4cd3de4ea"
+          TRELLO_LIST_ID: ""  # TODO: the MDR list on Structure Mod Todo
           INCLUDE_BODY: "true"
           EVENT_ACTION: ${{ github.event.action }}
           ISSUE_JSON: ${{ toJSON(github.event.issue) }}
