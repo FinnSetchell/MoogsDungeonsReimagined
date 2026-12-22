@@ -1,26 +1,29 @@
+# v2 publish manifest - FinnSetchell/MoogsDungeonsReimagined
+# Lives on the DEFAULT branch (1.21-datapack) only; every publish branch reads it from here.
+#
+# TODO: NOT ONBOARDED YET. The CurseForge and Modrinth pages don't exist, so the project ids
+# below are blank on purpose and a release will fail until they are set. Never copy ids from
+# another mod. The Structure Lib dependency is the library's own page, so it stays.
 schema: 1
 mod:
-  id: mos
-  displayName: "Moog's Ocean Structures"
+  id: mdr
+  displayName: "Moog's Dungeons Reimagined"
   environments: [Server]
-  name: MoogsOceanStructures
+  name: MoogsDungeonsReimagined
   validate: true
 platforms:
-  curseforge: { projectId: 1628830, slug: mos-moogs-ocean-structures }
-  modrinth:   { projectId: ZKBkklMv, slug: mos-moogs-ocean-structures }
+  curseforge: { projectId: "", slug: "" }   # TODO: set once the CurseForge page exists
+  modrinth:   { projectId: "", slug: "" }   # TODO: set once the Modrinth page exists
 discord:
-  embedColor: "#1e5fa8"
-  pingDefault: true
+  embedColor: "#5b6b4e"   # TODO: confirm the MDR colour
+  pingDefault: false
 dependencies:
   - { modrinth: 1oUDhxuy, curseforge: moogs-structure-lib, type: required }
 artifacts:
   - type: universal-jar
 targets:
-  - branch: 1.20-datapack
-    mc: { start: "1.20", end: "1.20.6" }
-    java: 21
-    displaySuffix: "[UNIVERSAL]"
+  # 1.21 only for now. Add a 1.20-datapack target when that branch is set up.
   - branch: 1.21-datapack
-    mc: { start: "1.21", end: "26.4.1" }
+    mc: { start: "1.21", end: "26.4.1" }   # fleet standard for universal 1.21 targets
     java: 21
     displaySuffix: "[UNIVERSAL]"
