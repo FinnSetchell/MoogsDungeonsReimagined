@@ -15,7 +15,7 @@ platforms:
   curseforge: { projectId: "", slug: "" }   # TODO: set once the CurseForge page exists
   modrinth:   { projectId: "", slug: "" }   # TODO: set once the Modrinth page exists
 discord:
-  embedColor: "#5b6b4e"   # TODO: confirm the MDR colour
+  embedColor: "#86b14f"
   pingDefault: false
 dependencies:
   - { modrinth: 1oUDhxuy, curseforge: moogs-structure-lib, type: required }
