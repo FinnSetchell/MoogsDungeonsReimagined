@@ -1,0 +1,294 @@
+{
+  "parent": "mos:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:conduit"
+    },
+    "title": {
+      "translate": "advancements.mos.all_seas.title",
+      "fallback": "Twenty thousand leagues"
+    },
+    "description": {
+      "translate": "advancements.mos.all_seas.description",
+      "fallback": "Find a wreck, the Rare Travel Ship, Atlantis, an Ocean Temple, a dragon skeleton and the Stone Hound"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "ship_wreck_oak": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mos:ship_wreck_oak"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ship_wreck_spruce": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mos:ship_wreck_spruce"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ship_wreck_dark_oak": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mos:ship_wreck_dark_oak"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "sunken_ship": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mos:sunken_ship"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "hauling_ship_1": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mos:hauling_ship_1"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ship_small": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mos:ship_small"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "long_ship": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mos:long_ship"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "rare_travel_ship": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mos:rare_travel_ship"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ruins_atlantis": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mos:ruins_atlantis"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "atlantis_tribune": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mos:atlantis_tribune"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ocean_temple": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mos:ocean_temple"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "small_ocean_temple": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mos:small_ocean_temple"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "sea_dragon_skeleton": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mos:sea_dragon_skeleton"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "dragon_skeleton": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mos:dragon_skeleton"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "prismarine_dog_statue": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mos:prismarine_dog_statue"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "ship_wreck_oak",
+      "ship_wreck_spruce",
+      "ship_wreck_dark_oak",
+      "sunken_ship",
+      "hauling_ship_1",
+      "ship_small",
+      "long_ship"
+    ],
+    [
+      "rare_travel_ship"
+    ],
+    [
+      "ruins_atlantis",
+      "atlantis_tribune"
+    ],
+    [
+      "ocean_temple",
+      "small_ocean_temple"
+    ],
+    [
+      "sea_dragon_skeleton",
+      "dragon_skeleton"
+    ],
+    [
+      "prismarine_dog_statue"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  }
+}

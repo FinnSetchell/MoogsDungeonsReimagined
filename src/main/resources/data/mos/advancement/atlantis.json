@@ -1,0 +1,60 @@
+{
+  "parent": "mos:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:trident"
+    },
+    "title": {
+      "translate": "advancements.mos.atlantis.title",
+      "fallback": "Lost and found"
+    },
+    "description": {
+      "translate": "advancements.mos.atlantis.description",
+      "fallback": "Find the ruins of Atlantis on the deep ocean floor"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "ruins_atlantis": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mos:ruins_atlantis"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "atlantis_tribune": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mos:atlantis_tribune"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "ruins_atlantis",
+      "atlantis_tribune"
+    ]
+  ]
+}

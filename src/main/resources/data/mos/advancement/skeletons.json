@@ -1,0 +1,60 @@
+{
+  "parent": "mos:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:bone_block"
+    },
+    "title": {
+      "translate": "advancements.mos.skeletons.title",
+      "fallback": "No bones about it"
+    },
+    "description": {
+      "translate": "advancements.mos.skeletons.description",
+      "fallback": "Find a dragon skeleton on the sea floor"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "sea_dragon_skeleton": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mos:sea_dragon_skeleton"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "dragon_skeleton": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mos:dragon_skeleton"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "sea_dragon_skeleton",
+      "dragon_skeleton"
+    ]
+  ]
+}

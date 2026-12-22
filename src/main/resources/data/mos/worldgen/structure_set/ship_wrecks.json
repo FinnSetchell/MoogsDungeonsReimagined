@@ -1,0 +1,29 @@
+{
+  "structures": [
+    {
+      "structure": "mos:ship_wreck_oak",
+      "weight": 3
+    },
+    {
+      "structure": "mos:ship_wreck_spruce",
+      "weight": 1
+    },
+    {
+      "structure": "mos:ship_wreck_dark_oak",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "moogs_structures:advanced_random_spread",
+    "spacing": 29,
+    "separation": 11,
+    "salt": 501212101,
+    "spread_type": "linear",
+    "frequency": 1,
+    "locate_offset": [
+      0,
+      0,
+      0
+    ]
+  }
+}

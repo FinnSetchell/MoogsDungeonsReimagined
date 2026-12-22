@@ -1,0 +1,32 @@
+{
+  "name": "mos:sunken_ship",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "location": "mos:1_21_9/sunken_spruce_ship/rear",
+        "locations": {
+          "1.21-1.21.8": "mos:1_21_0/sunken_spruce_ship/rear",
+          "1.21.9-26.3": "mos:1_21_9/sunken_spruce_ship/rear"
+        },
+        "projection": "rigid",
+        "processors": "mos:sunken_ship_mobs"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "location": "mos:1_21_9/sunken_birch_ship/rear",
+        "locations": {
+          "1.21-1.21.8": "mos:1_21_0/sunken_birch_ship/rear",
+          "1.21.9-26.3": "mos:1_21_9/sunken_birch_ship/rear"
+        },
+        "projection": "rigid",
+        "processors": "mos:sunken_ship_mobs"
+      }
+    }
+  ]
+}

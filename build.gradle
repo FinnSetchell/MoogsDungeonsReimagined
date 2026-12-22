@@ -1,0 +1,62 @@
+plugins {
+    id 'java'
+}
+
+group = "com.finndog"
+
+java {
+    withSourcesJar()
+}
+
+def modName = (project.findProperty('mod_name') ?: project.name) as String
+def mcVersion = project.findProperty('minecraft_version') as String
+def modId = project.findProperty('mod_id') as String
+version = project.findProperty('mod_version') as String
+def modDescription = project.findProperty('mod_description') as String
+def modHomepage = project.findProperty('mod_homepage') as String
+def modSources = project.findProperty('mod_sources') as String
+def modIssues = project.findProperty('mod_issues') as String
+def modDiscord = project.findProperty('mod_discord') as String
+def modKofi = project.findProperty('mod_kofi') as String
+def modCurseforge = project.findProperty('mod_curseforge') as String
+def modModrinth = project.findProperty('mod_modrinth') as String
+def modReleases = project.findProperty('mod_releases') as String
+def structureLibVersionRange = project.findProperty('structure_lib_version_range') as String
+
+repositories {
+    mavenCentral()
+}
+
+// Fleet naming: {ModName}-universal-{mc}-{version}.jar
+// Set on `base` rather than the jar task so the sources jar moves with it.
+base {
+    archivesName = "${modName}-universal-${mcVersion}"
+}
+
+tasks.processResources {
+    def meta = [
+            'version': version,
+            'mod_name': modName,
+            'mc_version': mcVersion,
+            'mod_id': modId,
+            'mod_description': modDescription,
+            'mod_homepage': modHomepage,
+            'mod_sources': modSources,
+            'mod_issues': modIssues,
+            'mod_discord': modDiscord,
+            'mod_kofi': modKofi,
+            'mod_curseforge': modCurseforge,
+            'mod_modrinth': modModrinth,
+            'mod_releases': modReleases,
+            'structure_lib_version_range': structureLibVersionRange,
+    ]
+    // Version and the other metadata values are expand() inputs, not file inputs, so
+    // Gradle cannot see them change. Without this, bumping mod_version leaves the
+    // previously expanded fabric.mod.json / mods.toml in place and the jar ships the
+    // OLD version string under a NEW file name.
+    inputs.properties(meta)
+    filesMatching('fabric.mod.json') { expand(meta) }
+    filesMatching('quilt.mod.json') { expand(meta) }
+    filesMatching('META-INF/*.toml') { expand(meta) }
+    filesMatching('pack.mcmeta') { expand(meta) }
+}

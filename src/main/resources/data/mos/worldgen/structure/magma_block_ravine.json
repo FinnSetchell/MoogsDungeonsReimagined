@@ -1,0 +1,23 @@
+{
+  "type": "moogs_structures:moogs_structures_generic_jigsaw_structure",
+  "start_pool": "mos:magma_block_ravine_pool",
+  "size": 1,
+  "step": "underground_structures",
+  "spawn_overrides": {},
+  "start_height": {
+    "absolute": 0
+  },
+  "terrain_adaptation": "none",
+  "enhanced_terrain_adaptation": {
+    "kernel_size": 24,
+    "kernel_distance": 64,
+    "top": "none",
+    "bottom": "bury"
+  },
+  "cannot_spawn_in_liquid": false,
+  "fully_submerged": true,
+  "project_start_to_heightmap": "OCEAN_FLOOR_WG",
+  "terrain_height_radius_check": 1,
+  "allowed_terrain_height_range": 5,
+  "biomes": "#mos:is_ocean"
+}

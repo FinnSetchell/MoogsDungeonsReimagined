@@ -1,0 +1,43 @@
+{
+  "parent": "mos:wrecks",
+  "display": {
+    "icon": {
+      "id": "minecraft:spyglass"
+    },
+    "title": {
+      "translate": "advancements.mos.travel_ship.title",
+      "fallback": "Captain's log"
+    },
+    "description": {
+      "translate": "advancements.mos.travel_ship.description",
+      "fallback": "Find the Rare Travel Ship, captain and all"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "rare_travel_ship": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mos:rare_travel_ship"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "rare_travel_ship"
+    ]
+  ]
+}

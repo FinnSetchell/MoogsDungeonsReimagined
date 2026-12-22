@@ -1,0 +1,21 @@
+{
+  "structures": [
+    {
+      "structure": "mos:rare_travel_ship",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "moogs_structures:advanced_random_spread",
+    "spacing": 115,
+    "separation": 43,
+    "salt": 195638274,
+    "spread_type": "linear",
+    "frequency": 1,
+    "locate_offset": [
+      0,
+      0,
+      0
+    ]
+  }
+}

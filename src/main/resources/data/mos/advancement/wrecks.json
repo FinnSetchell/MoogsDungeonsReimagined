@@ -1,0 +1,145 @@
+{
+  "parent": "mos:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:oak_boat"
+    },
+    "title": {
+      "translate": "advancements.mos.wrecks.title",
+      "fallback": "Wreck-reational diving"
+    },
+    "description": {
+      "translate": "advancements.mos.wrecks.description",
+      "fallback": "Find a shipwreck, a galleon or a longship"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "ship_wreck_oak": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mos:ship_wreck_oak"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ship_wreck_spruce": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mos:ship_wreck_spruce"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ship_wreck_dark_oak": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mos:ship_wreck_dark_oak"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "sunken_ship": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mos:sunken_ship"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "hauling_ship_1": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mos:hauling_ship_1"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ship_small": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mos:ship_small"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "long_ship": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mos:long_ship"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "ship_wreck_oak",
+      "ship_wreck_spruce",
+      "ship_wreck_dark_oak",
+      "sunken_ship",
+      "hauling_ship_1",
+      "ship_small",
+      "long_ship"
+    ]
+  ]
+}

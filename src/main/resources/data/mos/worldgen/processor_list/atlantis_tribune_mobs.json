@@ -1,0 +1,34 @@
+{
+  "processors": [
+    {
+      "processor_type": "moogs_structures:spawner_randomizing_processor",
+      "weighted_entities": [
+        {
+          "entity": "minecraft:guardian",
+          "weight": 5
+        },
+        {
+          "entity": "minecraft:drowned",
+          "weight": 4
+        }
+      ],
+      "min_spawn_delay": 200,
+      "max_spawn_delay": 800,
+      "spawn_count": 3,
+      "max_nearby_entities": 5,
+      "required_player_range": 16,
+      "spawn_range": 4
+    },
+    {
+      "processor_type": "moogs_structures:trial_spawner_randomizing_processor",
+      "nbt_version": "1.21",
+      "normal_config": "mos:atlantis_tribune/normal",
+      "ominous_config": "mos:atlantis_tribune/ominous"
+    },
+    {
+      "processor_type": "moogs_structures:vault_randomizing_processor",
+      "loot_table": "mos:vaults/atlantis_tribune/main",
+      "ominous_loot_table": "mos:vaults/atlantis_tribune/main_ominous"
+    }
+  ]
+}
